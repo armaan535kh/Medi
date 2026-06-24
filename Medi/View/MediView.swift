@@ -1,0 +1,24 @@
+//
+//  ContentView.swift
+//  Medi
+//
+//  Created by Armaan Khan  on 20/06/26.
+//
+
+import SwiftUI
+
+struct MediView: View {
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundStyle(.tint)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    MediView()
+}
